@@ -36,13 +36,13 @@
 <p>Tunnel, R., Jaggo, J., &amp; Luik, M. (n.d.). Ray Tracing, Space Partitioning, BVH. Retrieved from <a href="https://cglearn.codelight.eu/pub/computer-graphics">https://cglearn.codelight.eu/pub/computer-graphics</a></p>
 <p>&nbsp;</p>
 <p><strong>Comparing Quad and KD Trees Collision Test:</strong></p>
-<p><strong><img src="http://nicolasfish.nl/wp-content/uploads/2020/05/Collision-Test-Image.png" alt="" width="582" height="298" /></strong></p>
+<p><img src="http://nicolasfish.nl/wp-content/uploads/2020/05/Collision-Test-Image.png" alt="" width="582" height="298" /></p>
 <p>The average FPS of a no tree base case, a Quad, and KD tree with object counts ranging from 100 to 1600 objects running circle collision checks. The trees also have a capacity of 1.</p>
 <p><strong>Analysis:</strong></p>
 <p>A quick look at the graph and the Quadtree is clearly our winner dramatically increasing the average fps. The KD tree on the other hand though there is a clear boost it is not large enough to truly make a difference. Both trees where drawn with a capacity of 1, though this is not the most efficient way to divide our points it doses clearly show the cost of splitting the screen for each point. This helps us best compare with the next test.</p>
 <p>&nbsp;</p>
 <p><strong>Comparing Quad and KD Trees Capacity Test 1000:</strong></p>
-<p>&nbsp;<img src="http://nicolasfish.nl/wp-content/uploads/2020/05/Capacity-Test-1000-Image.png" alt="" /></p>
+<p><img src="http://nicolasfish.nl/wp-content/uploads/2020/05/Capacity-Test-1000-Image.png" alt="" width="582" height="297" /></p>
 <p>Average FPS of a no tree base case, a Quad, and KD tree with an object count of 1000 running circle collision checks. The tests run the trees with capacity ranging from 1 to 20.</p>
 <p><strong>Analysis:</strong></p>
 <p>With 1000 points increasing the quad tree capacity to its most efficient brings the average fps up to 50. This then plateaus with less impact as the tree splits less and less as the capacity increases. It is difficult to see if this changes the KD tree at all so let&rsquo;s do one more test with less points.</p>
